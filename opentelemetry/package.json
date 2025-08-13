@@ -1,0 +1,26 @@
+{
+  "name": "opentelemetry-azure-demo",
+  "version": "1.0.0",
+  "description": "Simple OpenTelemetry demo with Azure Application Insights",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "@azure/monitor-opentelemetry": "^1.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [
+    "opentelemetry",
+    "azure",
+    "application-insights",
+    "nodejs",
+    "monitoring"
+  ],
+  "author": "Demo",
+  "license": "MIT"
+}
